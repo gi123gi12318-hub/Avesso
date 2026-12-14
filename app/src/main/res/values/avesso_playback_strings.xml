@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="avesso_playback_time">%1$s / %2$s</string>
+    <string name="avesso_previous_frame">Quadro anterior</string>
+    <string name="avesso_next_frame">Próximo quadro</string>
+    <string name="avesso_enter_fullscreen">Abrir prévia em tela cheia</string>
+    <string name="avesso_exit_fullscreen">Sair da tela cheia</string>
+</resources>

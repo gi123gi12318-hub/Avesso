@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#FF2B2B2B</color>
+    <color name="brand_accent">#FFFF642E</color>
+    <color name="editor_background">#FF141211</color>
+    <color name="launcher_background">#FF141211</color>
+</resources>
